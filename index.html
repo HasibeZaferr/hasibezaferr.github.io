@@ -1,823 +1,192 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
-
+<html lang="tr">
 <head>
-    <meta charset="UTF-8"/>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Hasibe Zafer </title>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
-    <meta name="description" content="Hasibe Zafer"/>
-    <meta name="keywords" content="vcard, resposnive, retina, resume, jquery, css3, bootstrap, cv,blog, portfolio"/>
-    <meta name="author" content="lmtheme"/>
-    <link rel="shortcut icon" href="favicon.ico">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hasibe Zafer</title>
+<meta name="description" content="75 Hard Challenge boyunca paylaştığım içerikler, Canva tasarımlarım ve mobil uygulamalarım.">
+<meta property="og:title" content="Hasibe Zafer · 75 Hard Challenge">
+<meta property="og:description" content="Gün gün bütün içerikler ve linkler burada.">
+<meta property="og:image" content="https://hasibezaferr.github.io/site/paylasim.jpg">
+<meta property="og:url" content="https://hasibezaferr.github.io/">
+<meta name="theme-color" content="#d90f14">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;600;800&family=Instrument+Serif:ital@1&display=swap">
+<style>
+:root{color-scheme:light;--red:#d90f14;--deep:#a8070c;--lila:#d9c8ff;--sari:#f7e59a;--ink:#21131a;--ak:#fffdf6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sari);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,p{margin:0}
+h1,h2{font:400 clamp(40px,11vw,76px)/1.08 Anton,Impact,sans-serif;text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(36px,9vw,60px)}
+em{white-space:nowrap;font:italic 400 1.12em/1 "Instrument Serif",Georgia,serif;text-transform:none}
+a{color:inherit}
+a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.bant{padding-block:clamp(44px,7vw,88px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.ic{max-width:1080px;margin-inline:auto}
 
-    <link rel="stylesheet" href="css/bootstrap.css">
-    <link rel="stylesheet" href="css/normalize.css">
-    <link rel="stylesheet" href="css/font-awesome.css">
-    <link rel="stylesheet" href="css/font-awesome.min.css">
-    <link rel="stylesheet" href="css/transition-animations.css">
-    <link rel="stylesheet" href="css/owl.carousel.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-    <link rel="stylesheet" href="css/animate.css">
-    <link rel="stylesheet" href="css/main.css" type="text/css">
-    <link href="https://fonts.googleapis.com/css?family=Oswald" rel="stylesheet">
+.hero{background:var(--red);color:var(--ak)}
+.hero img{width:100%}
+.hero .yazi{padding:26px max(5vw,18px) 40px}
+.hero p{font-size:19px;margin-top:12px;max-width:34ch}
+.dugme{display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;margin-top:22px;padding:12px 26px;border:0;border-radius:18px;background:var(--sari);color:var(--ink);font:800 19px/1.2 Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 var(--deep);transition:transform .1s,box-shadow .1s}
+.dugme:active{transform:translateY(5px);box-shadow:0 1px 0 var(--deep)}
 
-    <!-- This styles needs for demo -->
-    <link rel="stylesheet" href="preview/lmpixels-demo-panel.css" type="text/css">
-    <!-- /This styles needs for demo -->
+.linkler{background:var(--lila);padding-block:26px}
+.linkler ul{list-style:none;margin:0 auto;padding:0;display:grid;gap:12px}
+.sat{display:flex;align-items:center;gap:14px;width:100%;min-height:68px;padding:12px 16px;border-radius:18px;background:var(--ak);text-decoration:none;font-weight:800;font-size:18px;line-height:1.25;transition:transform .1s}
+a.sat:active{transform:scale(.97)}
+.sat small{display:block;font-weight:400;font-size:15px}
+.sat>svg:first-child{flex:none;width:44px;height:44px;padding:10px;border-radius:13px;background:var(--ink);color:var(--ak)}
+.sat .ok{flex:none;margin-left:auto;width:22px;height:22px}
+.sat.yok{background:none;border:2px dashed #21131a80;font-weight:600}
 
-    <script>
-        (function (i, s, o, g, r, a, m) {
-            i['GoogleAnalyticsObject'] = r;
-            i[r] = i[r] || function () {
-                (i[r].q = i[r].q || []).push(arguments)
-            }, i[r].l = 1 * new Date();
-            a = s.createElement(o),
-                m = s.getElementsByTagName(o)[0];
-            a.async = true;
-            a.src = g;
-            m.parentNode.insertBefore(a, m)
-        })(window, document, 'script', '../../../../../www.google-analytics.com/analytics.js', 'ga');
+.ust{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 24px;margin-bottom:24px}
+.ust p{max-width:36ch}
+#izgara{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.kutu{aspect-ratio:1;display:grid;place-content:center;justify-items:center;padding:0;border:0;border-radius:15px;font:400 25px/1 Anton,Impact,sans-serif;color:#5f4f1c;background:#ecd673}
+.kutu span{font:600 13px/1.2 Figtree,system-ui,sans-serif}
+.kutu.acik{background:var(--red);color:var(--ak);cursor:pointer;box-shadow:0 5px 0 var(--deep);transition:transform .1s,box-shadow .1s}
+.kutu.acik:active{transform:translateY(4px);box-shadow:0 1px 0 var(--deep)}
+.kutu.bas{grid-column:1/-1;aspect-ratio:auto;min-height:128px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 22px;border-radius:24px;text-align:left;font-size:clamp(36px,10.5vw,64px);margin-bottom:8px}
+.kutu.bas span{display:block;font-size:17px;margin-top:8px}
+.kutu.bas svg{flex:none;width:56px;height:56px;padding:15px;border-radius:50%;background:var(--sari);color:var(--ink)}
 
-        ga('create', 'UA-92992662-1', 'auto');
-        ga('send', 'pageview');
+.neler{background:var(--ink);color:var(--ak)}
+.ikili{display:grid;gap:16px;margin-top:26px}
+.kart{padding:26px 22px;border-radius:26px;display:flex;flex-direction:column;align-items:flex-start;color:var(--ink)}
+.kart h3{font:400 32px/1.15 Anton,Impact,sans-serif}
+.kart p{margin:8px 0 20px}
+.kart .dugme{margin-top:auto;width:100%;background:var(--ink);color:var(--ak);box-shadow:none}
+.kart .etiket{margin-top:auto;min-height:60px;display:flex;align-items:center;font-weight:800;font-size:19px}
 
-    </script>
+.ben{background:var(--ak)}
+.ben .ic{display:grid;gap:28px}
+.ben img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:28px;box-shadow:10px 10px 0 var(--lila)}
+.ben .foto{padding-right:10px;max-width:min(76vw,420px)}
+.ben p{margin-top:14px;max-width:62ch}
+.ben .ilk{font-size:21px;font-weight:600;line-height:1.4}
 
-    <script src="js/jquery-2.1.3.min.js"></script>
-    <script src="js/modernizr.custom.js"></script>
+footer{background:var(--red);color:var(--ak);text-align:center}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 10px;margin-top:14px}
+footer a{display:flex;align-items:center;min-height:48px;padding:0 12px;font-weight:800;font-size:18px}
 
+dialog{width:100%;max-width:520px;max-height:88dvh;margin:auto auto 0;padding:26px max(20px,env(safe-area-inset-right,0px)) calc(26px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px));border:0;border-radius:30px 30px 0 0;background:var(--lila);color:var(--ink);overflow:auto}
+dialog::backdrop{background:#21131acc}
+dialog[open]{animation:cik .25s ease-out}
+@keyframes cik{from{transform:translateY(60px)}}
+dialog header{display:flex;justify-content:space-between;align-items:start;gap:12px}
+dialog h2{font-size:clamp(32px,9vw,44px)}
+dialog p{margin:10px 0 18px}
+dialog #liste{display:grid;gap:12px}
+#kapat{flex:none;width:48px;height:48px;padding:13px;border:0;border-radius:50%;background:var(--ink);color:var(--ak);cursor:pointer}
+@media(min-width:760px){
+ .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+ .hero img{height:min(86vh,760px);object-fit:cover;order:2}
+ .hero .yazi{padding:40px 5vw}
+ .dugme{display:inline-flex}
+ .linkler ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #izgara{grid-template-columns:repeat(10,minmax(0,1fr))}
+ .ikili{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ben .ic{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:56px}
+ dialog{margin:auto;border-radius:30px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
-<!-- Loading animation -->
-<div class="preloader">
-    <div class="preloader-animation">
-        <div class="dot1"></div>
-        <div class="dot2"></div>
-    </div>
-</div>
-<!-- /Loading animation -->
-
-<div id="page" class="page">
-    <!-- Header -->
-    <header id="site_header" class="header mobile-menu-hide">
-        <div class="my-photo">
-            <img src="images/my_photo.jpg" alt="image">
-            <div class="mask"></div>
-        </div>
-
-        <div class="site-title-block">
-            <h1 class="site-title">Hasibe Zafer</h1>
-            <p class="site-description">Flutter Developer</p>
-        </div>
-
-        <!-- Navigation & Social buttons -->
-        <div class="site-nav">
-            <!-- Main menu -->
-            <ul id="nav" class="site-main-menu">
-
-                <li>
-                    <a class="pt-trigger" href="#about_me" data-animation="59" data-goto="1">About Me</a>
-                </li>
-                <!-- /About Me Subpage link -->
-                <li>
-                    <a class="pt-trigger" href="#resume" data-animation="60" data-goto="2">My Resume</a>
-                </li>
-                <li>
-                    <a class="pt-trigger" href="#portfolio" data-animation="61" data-goto="3">My Portfolio</a>
-                </li>
-                <li>
-                    <a class="pt-trigger" href="#contact" data-animation="59" data-goto="4">Contact</a>
-                </li>
-            </ul>
-            <!-- /Main menu -->
-
-            <!-- Social buttons -->
-            <ul class="social-links">
-                <li><a class="tip social-button" href="https://www.linkedin.com/in/hasibe-zafer-023186176/"
-                       title="Linkedin"><i class="fa fa-linkedin"></i></a></li>
-                <!-- <li><a class="tip social-button" href="https://twitter.com/HasibeZafer" title="Twitter"><i class="fa fa-twitter"></i></a></li> <!-- Full list of social icons: http://fontawesome.io/icons/#brand -->
-                <li><a class="tip social-button" href="https://github.com/HasibeZaferr" title="Github"><i
-                        class="fa fa-github"></i></a></li>
-                <li><a class="tip social-button" href="https://medium.com/@HasibeZafer" title="Medium"><i
-                        class="fa fa-medium"></i></a></li>
-                <li><a class="tip social-button" href="https://www.canva.com/p/hasibezafer/" title="Canva"><i
-                        class="fa fa-paint-brush"></i></a></li>
-            </ul>
-
-            <div align="center">
-                <script language="Javascript" src="http://sa.sayaclar.com/c/s4.php?a=3q1xsh7&s=1a2"></script>
-            </div>
-            <!-- /Social buttons -->
-        </div>
-        <!-- Navigation & Social buttons -->
-    </header>
-    <!-- /Header -->
-
-    <!-- Mobile Header -->
-    <div class="mobile-header mobile-visible">
-        <div class="mobile-logo-container">
-            <div class="mobile-site-title">Hasibe Zafer</div>
-        </div>
-
-        <a class="menu-toggle mobile-visible">
-            <i class="fa fa-bars"></i>
-        </a>
-    </div>
-    <!-- /Mobile Header -->
-
-    <!-- Main Content -->
-    <div id="main" class="site-main">
-        <!-- Page changer wrapper -->
-        <div class="pt-wrapper">
-            <!-- Subpages -->
-            <div class="subpages">
-
-                <!-- Home Subpage
-                <section class="pt-page pt-page-1 section-with-bg section-paddings-0"
-                         style="background-image: url(images/home_page_bg_2.jpg);" data-id="home">
-                    <div class="home-page-block-bg">
-                        <div class="mask"></div>
-                    </div>
-                    <div class="home-page-block">
-                        <div class="v-align">
-                            <h3>Geleceği Yazan Kadınlar Lansmanı</h3>
-                            <div id="rotate" class="text-rotate">
-                                <div>
-                                    <p class="home-page-description">Cumhurbaşkanlığı Külliyesi</p>
-                                </div>
-
-                            </div>
-
-                            <div class="block end" style="text-align: center">
-                                <ul class="info-list">
-
-                                   <li><span class="title" style="margin-left:55px">Araştırmaya Meraklı.</span><span class="value"></span></li>
-                                      <li><span class="title" style="margin-left:65px">Öğrenmeye aşık.</span><span class="value"></span></li>
-                                      <li><span class="title" style="margin-left:25px">İngilizce Dökümandan Öğrenir.</span><span class="value"></span></li>
-                                      <li><span class="title" style="margin-left:55px">Türkçe İçerik Üretir.</span><span class="value"></span></li>
-
-                                      <li><span class="title" style="margin-left:12px">Android | Firebase | Augmented Reality.</span><span class="value"></span></li>
-
-
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </section>-->
-                <!-- End of Home Subpage -->
-
-                <!-- About Me Subpage -->
-                <section class="pt-page pt-page-1" data-id="about_me">
-                    <div class="section-title-block">
-                        <h2 class="section-title">Hi There 👩🏽‍💻</h2>
-                        <h5 class="section-description"></h5>
-                    </div>
-
-                    <div class="row">
-                        <div class="col-sm-12 col-md-12 subpage-block">
-                            <div class="general-info">
-                                <h3>I'm Hasibe Zafer.</h3>
-                                <p>⭐️ I'm a Flutter Developer.</p>
-                                <p>⭐ ️I worked as an Android Developer in the Paycell team at Turkcell company in
-                                    Istanbul for about 3 years. Paycell is a mobile application that offers financial
-                                    solutions such as bill payment, online shopping, money transfer, OR transactions.
-                                    There are 20Mn+ users on Android, iOS, Huawei platforms.. </p>
-                                <p>⭐ ️In Paycell, I worked very excited project Known Your Customer. I have a Udacity
-                                    Machine Learning certificate so this artificial intelligence project was assigned to
-                                    me. Known Your Customer project is a customer identification project with artificial
-                                    intelligence consisting of 3 steps. I developed the end-to-end integration of this
-                                    project to the Paycell mobile application.</p>
-                                <p>⭐️ I worked as an Entrepreneur and Flutter Developer for about 2 years at Zela
-                                    Digital. I designed the user interfaces of two mobile applications with Figma. I
-                                    worked on the Flutter Development team. I managed social media accounts by designing
-                                    videos and images promoting applications with Canva. You can review these works on
-                                    my Portfolio page.</p>
-                                <p>⭐️ I am a volunteer mobile programming trainer in social responsibility projects. I
-                                    worked as a mobile programming trainer in four different cities in the Turkcell
-                                    "Women Writing the Future" program. My students placed 2nd and 3rd in the
-                                    competition. In this project, I was selected as Turkey's most successful mobile
-                                    programming trainer.</p>
-                                <p></p>
-                            </div>
-                        </div>
-
-
-                    </div>
-                </section>
-
-                <section class="pt-page pt-page-2" data-id="resume">
-                    <div class="section-title-block">
-                        <h2 class="section-title">My Resume 👩🏽‍💻 </h2>
-                        <h5 class="section-description"></h5>
-                    </div>
-
-                    <div class="row">
-
-
-
-                        <div class="col-sm-6 col-md-4 subpage-block">
-                            <div class="block-title">
-                                <h3>Experience</h3>
-                            </div>
-                            <div class="timeline">
-                                <!-- Single event -->
-
-                                <div class="timeline-event te-primary">
-                                    <h5 class="event-date">2020 - 2022</h5>
-                                    <h4 class="event-name">Zela Digital</h4>
-                                    <span class="event-description">Entrepreneur & Flutter Developer</span>
-                                    <p></p>
-                                </div>
-
-                                <div class="timeline-event te-primary">
-                                    <h5 class="event-date">2018 - 2020</h5>
-                                    <h4 class="event-name">Turkcell Technology</h4>
-                                    <span class="event-description">Android Developer</span>
-                                    <p></p>
-                                </div>
-
-                                <div class="timeline-event te-primary">
-                                    <h5 class="event-date">2017-2018</h5>
-                                    <h4 class="event-name">TOBB-Facebook SheMeansBusiness Trainer</h4>
-                                    <span class="event-description"></span>
-                                    <p></p>
-                                </div>
-
-                                <div class="timeline-event te-primary">
-                                    <h5 class="event-date">2017</h5>
-                                    <h4 class="event-name">Turkcell Women Write to Future Program Android Trainer</h4>
-                                    <span class="event-description"></span>
-                                    <p></p>
-                                </div>
-
-                                <div class="timeline-event te-primary">
-                                    <h5 class="event-date">2016-2017</h5>
-                                    <h4 class="event-name">Turkcell Ambassador</h4>
-                                    <span class="event-description"></span>
-                                    <p></p>
-                                </div>
-                            </div>
-
-
-                        </div>
-
-                        <div class="col-sm-6 col-md-4 subpage-block ">
-                            <div class="block-title">
-                                <h3>Certificaties</h3>
-                            </div>
-
-
-                            <div class="timeline-event te-primary">
-                                <h5 class="event-date">2022</h5>
-                                <h4 class="event-name">Google</h4>
-                                <h4 class="event-description">Application Development with Flutter</h4>
-                                <span class="event-description"><a href="https://verified.cv/en/verify/86040612353020?ref">Certificate Link</a></span>
-                                <p></p>
-                            </div>
-
-                            <div class="timeline-event te-primary">
-                                <h5 class="event-date">2022</h5>
-                                <h4 class="event-name">Google and App Academy</h4>
-                                <h4 class="event-description">Technology Entrepreneurship</h4>
-                                <span class="event-description"><a href="https://verified.cv/en/verify/25974865852661?ref">Certificate Link</a></span>
-                                <p></p>
-                            </div>
-                            <!-- Single event -->
-                            <div class="timeline-event te-primary">
-                                <h5 class="event-date">2022</h5>
-                                <h4 class="event-name">Google</h4>
-                                <h4 class="event-name">Flutter and Entrepreneurship Graduation</h4>
-                                <span class="event-description"><a href="https://verified.cv/en/verify/93120345926443?ref">Certificate Link</a></span>
-                                <p></p>
-                            </div>
-                            <!-- Single event -->
-
-                            <div class="timeline-event te-primary">
-                                <h5 class="event-date">2022</h5>
-                                <h4 class="event-name">Coursera</h4>
-                                <h4 class="event-description">Google Project Managment</h4>
-                                <span class="event-description"><a href="https://www.coursera.org/account/accomplishments/specialization/certificate/9HGRZFN4CZ82">Certificate Link</a></span>
-                                <p></p>
-                            </div>
-
-                            <div class="timeline-event te-primary">
-                                <h5 class="event-date">2019</h5>
-                                <h4 class="event-name">Udacity</h4>
-                                <h4 class="event-description">Machine Learning Engineer Nanodegree</h4>
-                                <span class="event-description"><a href="https://graduation.udacity.com/confirm/RK54E7CU">Certificate Link</a></span>
-                                <p></p>
-                            </div>
-                            <!-- Single event -->
-                            <div class="timeline-event te-primary">
-                                <h5 class="event-date">2017</h5>
-                                <h4 class="event-name">Turkcell</h4>
-                                <h4 class="event-description">Android 401 Nanodegree</h4>
-
-                            </div>
-
-                        </div>
-                        <div class="col-sm-6 col-md-4 subpage-block">
-                            <div class="block-title">
-                                <h3>Skills</h3>
-                            </div>
-
-                            <div class="skills-info">
-
-                                <h4>Flutter</h4>
-                                <div class="skill-container">
-                                    <div class="skill-percentage skill-1"></div>
-                                </div>
-
-                                <h4>Dart</h4>
-                                <div class="skill-container">
-                                    <div class="skill-percentage skill-1"></div>
-                                </div>
-
-                                <h4>Android</h4>
-                                <div class="skill-container">
-                                    <div class="skill-percentage skill-1"></div>
-                                </div>
-
-                                <h4>Java</h4>
-                                <div class="skill-container">
-                                    <div class="skill-percentage skill-1"></div>
-                                </div>
-
-                                <h4>Firebase</h4>
-                                <div class="skill-container">
-                                    <div class="skill-percentage skill-2"></div>
-                                </div>
-
-                                <h4>Figma</h4>
-                                <div class="skill-container">
-                                    <div class="skill-percentage skill-2"></div>
-                                </div>
-
-                                <h4>Canva</h4>
-                                <div class="skill-container">
-                                    <div class="skill-percentage skill-2"></div>
-                                </div>
-
-
-                            </div>
-
-                            <br><br>
-
-                            <div class="subpage-block">
-                                <div class="block-title">
-                                    <h3>Education</h3>
-                                </div>
-
-
-                                <div class="timeline-event te-primary">
-                                    <h5 class="event-date">2017-2019</h5>
-                                    <h4 class="event-name">Anadolu University</h4>
-                                    <span class="event-description">Brand Communication and Marketing</span>
-                                    <p></p>
-                                </div>
-
-                                <div class="timeline-event te-primary">
-                                    <h5 class="event-date">2012-2017</h5>
-                                    <h4 class="event-name">Karabuk University</h4>
-                                    <span class="event-description">Computer Engineering</span>
-                                    <p></p>
-                                </div>
-                                <!-- Single event -->
-                                <div class="timeline-event te-primary">
-                                    <h5 class="event-date">2007-2011</h5>
-                                    <h4 class="event-name">Husnu Ozyegin High School</h4>
-                                    <span class="event-description">Istanbul</span>
-                                    <p></p>
-                                </div>
-                                <!-- Single event -->
-
-                            </div>
-                        </div>
-
-
-
-                    </div>
-                </section>
-                <!-- End Resume Subpage -->
-
-
-                <!-- Portfolio Subpage -->
-                <section class="pt-page pt-page-4" data-id="portfolio">
-                    <div class="section-title-block">
-                        <h2 class="section-title">My Portfolio 👩🏽‍💻 </h2>
-                        <h5 class="section-description"></h5>
-                    </div>
-
-                    <!-- Portfolio Content -->
-                    <div class="portfolio-content">
-
-                        <p>I've worked at great companies and projects 🥳</p>
-                        <!-- Portfolio filter -->
-                        <!--  <ul id="portfolio_filters" class="portfolio-filters">
-                              <li class="active">
-                                  <a class="filter btn btn-sm btn-link active" data-group="all">All</a>
-                              </li>
-                              <li>
-                                  <a class="filter btn btn-sm btn-link" data-group="media">Flutter Project</a>
-                              </li>
-                              <li>
-                                  <a class="filter btn btn-sm btn-link" data-group="illustration">Mobile UI With Figma</a>
-                              </li>
-                              <li>
-                                  <a class="filter btn btn-sm btn-link" data-group="video">Social Media Design with Canva</a>
-                              </li>
-                          </ul> -->
-                        <!-- End of Portfolio filter -->
-
-                        <!-- Portfolio Grid -->
-                        <div id="portfolio_grid" class="portfolio-grid portfolio-masonry masonry-grid-3">
-
-                            <!-- Portfolio Item 1 -->
-                            <!--  <figure class="item" data-groups='["all", "video"]'>
-                                  <a href="https://play.google.com/store/apps/developer?id=HipoKampus">
-                                      <img src="images/portfolio/1.jpg" alt="">
-                                      <div>
-                                          <h5 class="name">Dimidi</h5>
-                                          <small></small>
-                                         <i class="fa fa-file-text-o"></i>
-                                      </div>
-                                  </a>
-                              </figure>
-
-                              <figure class="item" data-groups='["all", "video"]'>
-                                  <a href="https://medium.com/timya">
-                                      <img src="images/portfolio/2.jpg" alt="">
-                                      <div>
-                                          <h5 class="name">Supero</h5>
-                                          <small></small>
-                                      </div>
-                                  </a>
-                              </figure>
-
-                              <figure class="item" data-groups='["all", "video"]'>
-                                  <a href="https://gelecegiyazanlar.turkcell.com.tr/blog/karabuk-universitesinde-android-ve-firebase-egitimi"
-                                     title="Android Firebase Etkinlik" class="lightbox mfp-iframe">
-                                      <img src="images/portfolio/4.jpg" alt="">
-                                      <div>
-                                          <h5 class="name">Android Firebase Etkinlik</h5>
-                                          <small></small>
-                                           <i class="fa fa-video-camera"></i>
-                                      </div>
-                                  </a>
-                              </figure>
-
-                              <figure class="item" data-groups='["all", "video"]'>
-                                  <a class="ajax-page-load" href="gelecegiyazankadinlar.html">
-                                      <img src="images/portfolio/5.png" alt="">
-                                      <div>
-                                          <h5 class="name">Geleceği Yazan Kadınlar Eğitmenlik</h5>
-                                          <small></small>
-                                            <i class="fa fa-video-camera"></i>
-                                      </div>
-                                  </a>
-                              </figure>
-
-                              <figure class="item" data-groups='["all", "video"]'>
-                                  <a class="ajax-page-load" href="shemeansbusiness.html">
-                                      <img src="images/portfolio/6.jpg" alt="">
-                                      <div>
-                                          <h5 class="name">TOBB-Facebook SheMeansBusiness Eğitmenlik</h5>
-                                          <small></small>
-                                           <i class="fa fa-video-camera"></i>
-                                      </div>
-                                  </a>
-                              </figure>
-
-                              <figure class="item" data-groups='["all", "media"]'>
-                                  <a class=""
-                                     href="hipo/index.html">
-                                      <img src="images/portfolio/8.png" alt="">
-                                      <div>
-                                          <h5 class="name">8. Sınıf Fen Bilgisi</h5>
-                                          <small></small>
-                                          <i class="fa fa-video-camera"></i>
-                                      </div>
-                                  </a>
-                              </figure>
-
-                              <figure class="item" data-groups='["all", "media"]'>
-                                  <a class="" href="https://github.com/HasibeZaferr/Hackerrank">
-                                      <img src="images/portfolio/9.png" alt="">
-                                      <div>
-                                          <h5 class="name">HackerRank</h5>
-                                          <small></small>
-                                          <i class="fa fa-video-camera"></i>
-                                      </div>
-                                  </a>
-                              </figure> -->
-
-                            <figure class="item" data-groups='["all", "media"]'>
-                                <a class="ajax-page-load"
-                                   href="portfolio_project/portfolio_landing_page/turkcell.html">
-                                    <img src="portfolio_project/project-cover-photo/cover-photo-turkcell.png" alt="">
-                                    <div>
-                                        <h5 class="name">Turkcell</h5>
-                                        <small></small>
-                                        <!--   <i class="fa fa-video-camera"></i> -->
-                                    </div>
-                                </a>
-                            </figure>
-
-                            <figure class="item" data-groups='["all", "media"]'>
-                                <a class="ajax-page-load"
-                                   href="portfolio_project/portfolio_landing_page/paycell.html">
-                                    <img src="portfolio_project/project-cover-photo/cover-photo-paycell.png" alt="">
-                                    <div>
-                                        <h5 class="name">Paycell</h5>
-                                        <small></small>
-                                        <!--   <i class="fa fa-video-camera"></i> -->
-                                    </div>
-                                </a>
-                            </figure>
-
-                            <figure class="item" data-groups='["all", "media"]'>
-                                <a class="ajax-page-load" href="portfolio_project/portfolio_landing_page/dimidi.html">
-                                    <img src="portfolio_project/project-cover-photo/cover-photo-dimidi.png" alt="">
-                                    <div>
-                                        <h5 class="name">Dimidi</h5>
-                                        <small></small>
-                                        <!--   <i class="fa fa-video-camera"></i> -->
-                                    </div>
-                                </a>
-                            </figure>
-
-                            <figure class="item" data-groups='["all", "media"]'>
-                                <a class="ajax-page-load"
-                                   href="portfolio_project/portfolio_landing_page/supero.html">
-                                    <img src="portfolio_project/project-cover-photo/cover-photo-supero.png" alt="">
-                                    <div>
-                                        <h5 class="name">Supero</h5>
-                                        <small></small>
-                                        <!--   <i class="fa fa-video-camera"></i> -->
-                                    </div>
-                                </a>
-                            </figure>
-
-                            <figure class="item" data-groups='["all", "media"]'>
-                                <a class="ajax-page-load"
-                                   href="portfolio_project/portfolio_landing_page/hippocampus.html">
-                                    <img src="portfolio_project/project-cover-photo/cover-photo-hippocampus.png" alt="">
-                                    <div>
-                                        <h5 class="name">Hippocampus</h5>
-                                        <small></small>
-                                        <!--   <i class="fa fa-video-camera"></i> -->
-                                    </div>
-                                </a>
-                            </figure>
-
-                            <figure class="item" data-groups='["all", "media"]'>
-                                <a class="ajax-page-load"
-                                   href="portfolio_project/portfolio_landing_page/enneagram.html">
-                                    <img src="portfolio_project/project-cover-photo/cover-photo-enneagram.png" alt="">
-                                    <div>
-                                        <h5 class="name">Enneagram</h5>
-                                        <small></small>
-                                        <!--   <i class="fa fa-video-camera"></i> -->
-                                    </div>
-                                </a>
-                            </figure>
-
-                            <figure class="item" data-groups='["all", "media"]'>
-                                <a class="ajax-page-load"
-                                   href="portfolio_project/portfolio_landing_page/quote.html">
-                                    <img src="portfolio_project/project-cover-photo/cover-photo-quote.png" alt="">
-                                    <div>
-                                        <h5 class="name">Quote</h5>
-                                        <small></small>
-                                        <!--   <i class="fa fa-video-camera"></i> -->
-                                    </div>
-                                </a>
-                            </figure>
-
-                            <figure class="item" data-groups='["all", "media"]'>
-                                <a class="ajax-page-load"
-                                   href="portfolio_project/portfolio_landing_page/practical_english.html">
-                                    <img src="portfolio_project/project-cover-photo/cover-photo-practical-english.png"
-                                         alt="">
-                                    <div>
-                                        <h5 class="name">Practical English</h5>
-                                        <small></small>
-                                        <!--   <i class="fa fa-video-camera"></i> -->
-                                    </div>
-                                </a>
-                            </figure>
-
-                           <!-- <figure class="item" data-groups='["all", "media"]'>
-                                <a class="ajax-page-load"
-                                   href="">
-                                    <img src="portfolio_project/project-cover-photo/cover-photo-canva.png" alt="">
-                                    <div>
-                                        <h5 class="name">Canva</h5>
-                                        <small></small>
-                                          <i class="fa fa-video-camera"></i>
-                                    </div>
-                                </a>
-                            </figure>
-
-                            <figure class="item" data-groups='["all", "media"]'>
-                                <a class="ajax-page-load"
-                                   href="">
-                                    <img src="portfolio_project/project-cover-photo/cover-photo-toucan-learning.png"
-                                         alt="">
-                                    <div>
-                                        <h5 class="name">Toucan Learning</h5>
-                                        <small></small>
-                                        <i class="fa fa-video-camera"></i>
-                                    </div>
-                                </a>
-                            </figure> -->
-
-
-
-                        </div>
-                        <!-- /Portfolio Grid -->
-
-                    </div>
-                    <!-- /Portfolio Content -->
-
-                </section>
-                <!-- /Portfolio Subpage -->
-
-                <!-- Blog Subpage -->
-                <!--  <section class="pt-page pt-page-5" data-id="blog">
-                      <div class="section-title-block">
-                          <h2 class="section-title">Blog 👩🏽‍💻 </h2>
-                          <h5 class="section-description"></h5>
-                      </div>
-                      <div class="blog-masonry">
-
-
-                          <div class="item">
-                              <div class="blog-card">
-                                  <div class="media-block">
-                                      <a href="https://gelecegiyazanlar.turkcell.com.tr/konu/android/egitim/android-201/recyclerview-ile-listview-karsilastirilmasi">
-                                          <img class="post-image img-responsive" src="images/blog/recyclerview.jpg"
-                                               alt="blog-post-1"/>
-                                          <div class="mask"></div>
-                                      </a>
-                                  </div>
-                                  <div class="post-info">
-                                      <ul class="category">
-                                          <li>
-                                              <a href="https://gelecegiyazanlar.turkcell.com.tr/konu/android/egitim/android-201/recyclerview-ile-listview-karsilastirilmasi">Android</a>
-                                          </li>
-                                      </ul>
-                                      <a href="https://gelecegiyazanlar.turkcell.com.tr/konu/android/egitim/android-201/recyclerview-ile-listview-karsilastirilmasi">
-                                          <h4 class="blog-item-title">RecyclerView Kullanımı</h4></a>
-                                  </div>
-                              </div>
-                          </div>
-
-                          <div class="item">
-                              <div class="blog-card">
-                                  <div class="media-block">
-                                      <a href="https://medium.com/hasibezafer/listview-%C3%B6zelle%C5%9Ftirme-8fc3a10b4a93">
-                                          <img class="post-image img-responsive" src="images/blog/blog_post_1.jpg"
-                                               alt="blog-post-1"/>
-                                          <div class="mask"></div>
-                                      </a>
-                                  </div>
-                                  <div class="post-info">
-                                      <ul class="category">
-                                          <li>
-                                              <a href="https://medium.com/hasibezafer/listview-%C3%B6zelle%C5%9Ftirme-8fc3a10b4a93">Android</a>
-                                          </li>
-                                      </ul>
-                                      <a href="https://medium.com/hasibezafer/listview-%C3%B6zelle%C5%9Ftirme-8fc3a10b4a93">
-                                          <h4 class="blog-item-title">ListView Özelleştirme</h4></a>
-                                  </div>
-                              </div>
-                          </div>
-
-                          <div class="item">
-                              <div class="blog-card">
-                                  <div class="media-block">
-                                      <a href="https://medium.com/hasibezafer/android-google-maps-api-7fe1b673cde0">
-                                          <img class="post-image img-responsive" src="images/blog/blog_post_2.jpg"
-                                               alt="blog-post-2"/>
-                                          <div class="mask"></div>
-                                      </a>
-                                  </div>
-                                  <div class="post-info">
-                                      <ul class="category">
-                                          <li>
-                                              <a href="https://medium.com/hasibezafer/android-google-maps-api-7fe1b673cde0">Android</a>
-                                          </li>
-                                      </ul>
-                                      <a href="https://medium.com/hasibezafer/android-google-maps-api-7fe1b673cde0"><h4
-                                              class="blog-item-title">Google Maps API</h4></a>
-                                  </div>
-                              </div>
-                          </div>
-
-                          <div class="item">
-                              <div class="blog-card">
-                                  <div class="media-block">
-                                      <a href="https://medium.com/hasibezafer/android-material-design-navigationdrawer-acf094faa7b3">
-                                          <img class="post-image img-responsive" src="images/blog/blog_post_3.jpg"
-                                               alt="blog-post-3"/>
-                                          <div class="mask"></div>
-                                      </a>
-                                  </div>
-                                  <div class="post-info">
-                                      <ul class="category">
-                                          <li>
-                                              <a href="https://medium.com/hasibezafer/android-material-design-navigationdrawer-acf094faa7b3">Android</a>
-                                          </li>
-                                      </ul>
-                                      <a href="https://medium.com/hasibezafer/android-material-design-navigationdrawer-acf094faa7b3">
-                                          <h4 class="blog-item-title">Navigation Drawer</h4></a>
-                                  </div>
-                              </div>
-                          </div>
-                          <div class="item">
-                              <div class="blog-card">
-                                  <div class="media-block">
-                                      <a href="https://medium.com/hasibezafer/splash-screen-haz%C4%B1rlaman%C4%B1n-do%C4%9Fru-y%C3%B6ntemi-9a1ebf94ba13">
-                                          <img class="post-image img-responsive" src="images/blog/blog_post_4.jpg"
-                                               alt="blog-post-4"/>
-                                          <div class="mask"></div>
-                                      </a>
-                                  </div>
-                                  <div class="post-info">
-                                      <ul class="category">
-                                          <li>
-                                              <a href="https://medium.com/hasibezafer/splash-screen-haz%C4%B1rlaman%C4%B1n-do%C4%9Fru-y%C3%B6ntemi-9a1ebf94ba13">Android</a>
-                                          </li>
-                                      </ul>
-                                      <a href="https://medium.com/hasibezafer/splash-screen-haz%C4%B1rlaman%C4%B1n-do%C4%9Fru-y%C3%B6ntemi-9a1ebf94ba13">
-                                          <h4 class="blog-item-title">Splash Screen Hazırlamanın Doğru Yöntemi</h4></a>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-                  </section> -->
-
-                <section class="pt-page pt-page-5" data-id="contact">
-                    <div class="section-title-block">
-                        <h2 class="section-title">Contact 👩🏽‍💻 </h2>
-                        <h5 class="section-description"></h5>
-                    </div>
-
-                    <div class="row">
-                        <div class="col-sm-6 col-md-6 subpage-block">
-                            <div class="block-title">
-                                <h3></h3>
-                            </div>
-                            <p></p>
-                            <div class="contact-info-block">
-                                <div class="ci-icon">
-                                    <i class="pe-7s-icon pe-7s-map-marker"></i>
-                                </div>
-                                <div class="ci-text">
-                                    <h5>Istanbul Turkey</h5>
-                                </div>
-                            </div>
-                            <div class="contact-info-block">
-                                <div class="ci-icon">
-                                    <i class="pe-7s-icon pe-7s-mail"></i>
-                                </div>
-                                <div class="ci-text">
-                                    <h5>zaferhasibe@gmail.com</h5>
-                                </div>
-                            </div>
-                            <!-- End Contact Subpage -->
-
-                            <!--    </div> -->
-                        </div>
-                        <!-- /Page changer wrapper -->
-                    </div>
-                    <!-- /Main Content -->
-
-
-                    <script src="js/bootstrap.min.js"></script>
-                    <script src="js/page-transition.js"></script>
-                    <script src="js/imagesloaded.pkgd.min.js"></script>
-                    <script src="js/validator.js"></script>
-                    <script src="js/jquery.shuffle.min.js"></script>
-                    <script src="js/masonry.pkgd.min.js"></script>
-                    <script src="js/owl.carousel.min.js"></script>
-                    <script src="js/jquery.magnific-popup.min.js"></script>
-                    <script src="js/jquery.hoverdir.js"></script>
-                    <script src="js/main.js"></script>
-
-                    <!-- Demo Color changer Script -->
-                    <script src="preview/lmpixels-demo-panel.js"></script>
-                    <!-- /Demo Color changer Script -->
-
-                </section>
-            </div>
-        </div>
-    </div>
-</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="canva" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M4 20l1-5L16 4l4 4L9 19zM13 7l4 4"/></symbol>
+<symbol id="insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17" cy="7" r="1.3" fill="currentColor"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><circle cx="5" cy="5" r="2" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="3" d="M5 9v12M11 21V9M11 15c0-6 8-6 8 0v6"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M13 5l7 7-7 7"/></symbol>
+<symbol id="yildiz" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1l3.2 7 7.6.8-5.700 5.100 1.600 7.600L12 17.700 5.300 21.500l1.600-7.600L1.200 8.800 8.800 8z"/></symbol>
+</defs></svg>
+
+<header class="hero">
+ <img src="site/75-hard.jpg" width="1080" height="1190" alt="Hasibe elinde mikrofonla çalışma masasında, arkasında kırmızı harflerle 75 Hard Challenge yazıyor" fetchpriority="high">
+ <div class="yazi">
+  <h1>75 gün, <em>her gün</em> burada</h1>
+  <p>Ben Hasibe. Challenge boyunca paylaştığım bütün linkleri gün gün buraya koyuyorum.</p>
+  <a class="dugme" href="#baslangic">Başlangıç kutusunu aç <svg width="22" height="22" aria-hidden="true"><use href="#ok"/></svg></a>
+ </div>
+</header>
+
+<nav class="bant linkler" aria-label="Hesaplarım"><ul class="ic">
+ <li><a class="sat" href="https://www.canva.com/p/hasibezafer/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#canva"/></svg><span>Canva<small>Tasarımlarıma göz at</small></span><svg class="ok" aria-hidden="true"><use href="#ok"/></svg></a></li>
+ <li><a class="sat" href="https://www.instagram.com/hasibe.zafer/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#insta"/></svg><span>Instagram<small>@hasibe.zafer</small></span><svg class="ok" aria-hidden="true"><use href="#ok"/></svg></a></li>
+ <li><a class="sat" href="https://www.linkedin.com/in/hasibe-zafer-023186176/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#linkedin"/></svg><span>LinkedIn<small>Hasibe Zafer</small></span><svg class="ok" aria-hidden="true"><use href="#ok"/></svg></a></li>
+</ul></nav>
+
+<main>
+<section class="bant" id="gunler"><div class="ic">
+ <div class="ust"><h2>75 Hard Challenge</h2><p>Kırmızı kutular açık, dokun ve linklere ulaş. Diğerleri günü gelince açılacak.</p></div>
+ <div id="izgara"></div>
+</div></section>
+
+<section class="bant neler"><div class="ic">
+ <h2>Neler üretiyorum?</h2>
+ <div class="ikili">
+  <article class="kart" style="background:var(--lila)"><h3>Canva tasarımları</h3><p>Hazırladığım tasarımların hepsi Canva profilimde.</p><a class="dugme" href="https://www.canva.com/p/hasibezafer/" target="_blank" rel="noopener">Canva profilimi aç</a></article>
+  <article class="kart" style="background:var(--sari)"><h3>Mobil uygulamalar</h3><p>Geliştirdiğim uygulamaları burada tek tek tanıtacağım.</p><span class="etiket">Yakında burada</span></article>
+ </div>
+</div></section>
+
+<section class="bant ben" id="ben"><div class="ic">
+ <div class="foto"><img src="site/hasibe.jpg" width="640" height="637" loading="lazy" alt="Hasibe Zafer"></div>
+ <div>
+  <h2>Ben kimim?</h2>
+  <p class="ilk">Ben Hasibe Zafer. Flutter geliştiricisiyim ve Canva'da içerik üretiyorum.</p>
+  <p>Yaklaşık 3 yıl İstanbul'da, Turkcell'in Paycell ekibinde Android geliştirici olarak çalıştım. Paycell; fatura ödeme, online alışveriş, para transferi ve QR işlemleri sunan, Android, iOS ve Huawei'de 20 milyondan fazla kullanıcısı olan bir mobil uygulama.</p>
+  <p>Paycell'de beni çok heyecanlandıran bir projede yer aldım: Müşterini Tanı. Udacity Makine Öğrenmesi sertifikam olduğu için, 3 adımdan oluşan bu yapay zekâ destekli kimlik doğrulama projesi bana verildi. Uygulamaya entegrasyonunu uçtan uca ben geliştirdim.</p>
+  <p>Yaklaşık 2 yıl Zela Digital'de girişimci ve Flutter geliştiricisi olarak çalıştım. İki mobil uygulamanın arayüzünü Figma'da tasarladım, yazılım ekibinde yer aldım. Uygulamaları tanıtan video ve görselleri Canva'da hazırlayıp sosyal medya hesaplarını yönettim.</p>
+  <p>Sosyal sorumluluk projelerinde gönüllü mobil programlama eğitmenliği yapıyorum. Turkcell'in Geleceği Yazan Kadınlar programında dört farklı şehirde eğitim verdim. Öğrencilerim yarışmada 2. ve 3. oldu, ben de bu projede Türkiye'nin en başarılı mobil programlama eğitmeni seçildim.</p>
+ </div>
+</div></section>
+</main>
+
+<footer class="bant"><h2>Yarın <em>yine gel</em></h2>
+<nav aria-label="Alt linkler"><a href="https://www.instagram.com/hasibe.zafer/" target="_blank" rel="noopener">Instagram</a><a href="https://www.canva.com/p/hasibezafer/" target="_blank" rel="noopener">Canva</a><a href="https://www.linkedin.com/in/hasibe-zafer-023186176/" target="_blank" rel="noopener">LinkedIn</a></nav></footer>
+
+<dialog id="pencere" aria-labelledby="pb"><header><h2 id="pb"></h2><button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M4 4l16 16M20 4L4 20"/></svg></button></header><p id="pm"></p><div id="liste"></div></dialog>
+
+<script src="gunler.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), pencere=$('pencere');
+const bul=n=>GUNLER.find(g=>g.gun===n), ad=n=>n?'gun-'+n:'baslangic';
+const el=(t,c,y)=>{const e=document.createElement(t);if(c)e.className=c;if(y)e.textContent=y;return e};
+const ikon=(id,c)=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg'),u=document.createElementNS('http://www.w3.org/2000/svg','use');u.setAttribute('href','#'+id);s.setAttribute('aria-hidden','true');if(c)s.setAttribute('class',c);s.append(u);return s};
+for(let n=0;n<=75;n++){
+  const g=bul(n),b=el('button','kutu'+(g?' acik':'')+(n?'':' bas'));
+  if(n)b.append(el('span','','Gün'),String(n));
+  else{const d=el('div','','Başlangıç');d.append(el('span','','Buradan başla'));b.append(d,ikon('ok'))}
+  b.disabled=!g; b.setAttribute('aria-label',(n?'Gün '+n:'Başlangıç')+(g?', aç':', henüz açılmadı'));
+  b.onclick=()=>{location.hash=ad(n)};
+  $('izgara').append(b);
+}
+const goster=()=>{
+  const h=location.hash.slice(1), m=h==='baslangic'?0:/^gun-\d+$/.test(h)?+h.slice(4):null;
+  const g=m===null?null:bul(m);
+  if(!g){if(pencere.open)pencere.close();if(m!==null)$('gunler').scrollIntoView();return}
+  $('pb').textContent=g.baslik||'Gün '+m; $('pm').textContent=g.metin||'';
+  $('liste').replaceChildren(...g.linkler.map(l=>{
+    const a=el(l.link?'a':'div','sat'+(l.link?'':' yok')),s=el('span','',l.yazi);
+    s.append(el('small','',l.link?l.alt||'':'Yakında')); a.append(ikon(/canva\./.test(l.link)?'canva':'yildiz'),s);
+    if(l.link){a.href=l.link;a.target='_blank';a.rel='noopener';a.append(ikon('ok','ok'))}
+    return a}));
+  if(!pencere.open)pencere.showModal();
+};
+$('kapat').onclick=()=>pencere.close();
+pencere.onclick=e=>{if(e.target===pencere){const r=pencere.getBoundingClientRect();if(e.clientY<r.top||e.clientY>r.bottom||e.clientX<r.left||e.clientX>r.right)pencere.close()}};
+pencere.onclose=()=>{if(/^#(baslangic|gun-)/.test(location.hash))history.replaceState(null,'',location.pathname)};
+addEventListener('hashchange',goster); goster();
+}
+</script>
 </body>
-
-
 </html>
