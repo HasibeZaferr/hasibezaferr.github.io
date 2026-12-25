@@ -9,7 +9,7 @@ const GUNLER = [
     baslik: "75 Hard Challenge başlıyor",
     metin: "Başlamak için ihtiyacın olan linkler burada.",
     linkler: [
-      { yazi: "75 Hard Challenge", alt: "Challenge sayfasını aç", link: "" },
+      { yazi: "75 Hard Challenge", alt: "Challenge sayfasını aç", link: "https://www.canva.com/p/hasibezafer/collections/AYyicObjYQQuQRq7mVrIsA" },
       { yazi: "Canva profilim", alt: "Bütün tasarımlarım", link: "https://www.canva.com/p/hasibezafer/" }
     ]
   }
