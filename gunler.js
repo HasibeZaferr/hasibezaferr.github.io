@@ -12,5 +12,15 @@ const GUNLER = [
       { yazi: "75 Hard Challenge", alt: "Challenge sayfasını aç", link: "https://www.canva.com/p/hasibezafer/collections/AYyicObjYQQuQRq7mVrIsA" },
       { yazi: "Canva profilim", alt: "Bütün tasarımlarım", link: "https://www.canva.com/p/hasibezafer/" }
     ]
+  },
+  {
+    gun: 1,
+    baslik: "2027 takvimleri ve İngilizce hikâye",
+    metin: "Bugünün beş takvimi ve İngilizce dersinde okuduğum hikâyenin ilk üç bölümü.",
+    linkler: [
+      { yazi: "2027 takvimleri", alt: "Hepsi koleksiyonun en üstünde", link: "https://www.canva.com/p/hasibezafer/collections/AaJnE-LsVCXCgLxq9JlUcA" },
+      { yazi: "İngilizce hikâye", alt: "İlk 3 bölüm, PDF", link: "gun-1-ingilizce-hikaye.pdf" },
+      { yazi: "75 Hard Challenge", alt: "Challenge sayfasını aç", link: "https://www.canva.com/p/hasibezafer/collections/AYyicObjYQQuQRq7mVrIsA" }
+    ]
   }
 ];
